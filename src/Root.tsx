@@ -3,6 +3,7 @@ import { Composition } from "remotion";
 import { Main } from "./Main";
 import { StyleDemo } from "./StyleDemo";
 import { AfpVideo, AFP_DURATION } from "./afp/AfpVideo";
+import { AfpLedger, LEDGER_TOTAL } from "./afp2/AfpLedger";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -27,6 +28,14 @@ export const RemotionRoot: React.FC = () => {
       id="AfpBundling"
       component={AfpVideo}
       durationInFrames={AFP_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="AfpLedger"
+      component={AfpLedger}
+      durationInFrames={LEDGER_TOTAL}
       fps={30}
       width={1080}
       height={1920}
