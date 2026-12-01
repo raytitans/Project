@@ -151,18 +151,19 @@ Teks di layar di bawah ini **masih placeholder**. Naskah VO baru disusun setelah
 | Waktu | Bagian | Visual utama | Teks di layar (draft) | SFX |
 |---|---|---|---|---|
 | 0–5 | **Hook** | 0–1,5: "Generasi sandwich bisa wariskan" kata per kata. 1,5–3: counter emas naik ke **Aset Rp2,5 M**, lalu _"tanpa biaya?"_ kecil miring. 3–5: cap "SCAM?" menghantam dan bergetar, push-in ke kartu berita | "Generasi sandwich bisa wariskan **Aset Rp2,5 M**… _tanpa biaya?_" → "Kedengarannya **scam**, kan?" | whoosh, tick, impact |
-| 5–10 | Masalah 1 | Kartu berita masuk miring, stabilo emas di angka | "**9 dari 10** pekerja menanggung 2 generasi" · *Sumber: Survei Sun Life 2026* | paper slide, marker |
-| 10–15 | Masalah 2 | Kartu berita kedua menumpuk di atas yang pertama | "**62%** generasi sandwich berutang dalam setahun" · *Sumber: YouGov 2025* | paper slide, marker |
-| 15–20 | Masalah 3 | Kartu ketiga menumpuk | "Hanya **5%** lansia hidup dari dana pensiun" · *Sumber: BPS 2025* | paper slide, marker |
-| 20–27 | Puncak masalah | Tumpukan sandwich 3 generasi, lapis "Anda" tergencet, rantai emas menegang | "Kalau tidak disiapkan… **anak Anda** berikutnya" | low rumble, tick melambat |
-| 27–31 | **Titik balik** | Rantai patah → sapuan kuas → "PUTUSKAN RANTAINYA" (serif kapital) | "**PUTUSKAN RANTAINYA**" | chain snap, sweep, impact |
-| 31–37 | Solusi 1 | Dua kartu polis tanpa nama masuk lalu mengunci | "Cukup **2 polis**. Bayar **5 tahun**." | glass shimmer, click |
-| 37–43 | Solusi 2 | Garis waktu usia, nominal cair di-blur "Rp•••" | "Dana hari tua **cair 2 kali**. Modal *balik*." | tick, ding × 2 |
-| 43–49 | Solusi 3 | Angka hero Rp2,5 M dengan gradasi emas foil dan label serif | "Rp2,5 M untuk keluarga, ^praktis gratis^" | riser → impact |
-| 49–57 | Penasaran | Kartu kaca dengan angka-angka buram, ikon gembok | "Hitungannya? **Ada.** Tapi tidak muat di sini." | soft pop |
-| 57–62 | **CTA** (ditahan 5 dtk) | "Valid / Scam??" besar, lalu baris kecil di bawahnya | "**Valid / Scam??** Coba komentar / WA saya jawabanmu?" + Raymon · 0812 8909 0202 | impact logo, musik fade |
+| 5,5–10 | Masalah 1 | Kartu berita masuk miring, stabilo emas di angka | "**Hampir 50%** usia 25–45 tahun adalah generasi sandwich" · *Sumber: Katadata Insight Center × Astra Life, 2021* | paper slide, marker |
+| 10–14,5 | Masalah 2 | Kartu kedua menumpuk di atas yang pertama | "**9 dari 10** pekerja menanggung 2 generasi" · *Sumber: Survei Sun Life Indonesia, 2026* | paper slide, marker |
+| 14,5–19 | Masalah 3 | Kartu ketiga menumpuk | "**62%** generasi sandwich berutang dalam setahun" · *Sumber: YouGov, 2025* | paper slide, marker |
+| 19–23,5 | Masalah 4 | Kartu keempat menumpuk | "Hanya **5,43%** lansia hidup dari dana pensiun" · *Sumber: BPS, 2025* | paper slide, marker |
+| 23,5–29 | Puncak masalah | Tumpukan sandwich 3 generasi, lapis "Anda" tergencet; lalu tumpukan bergeser dan "Anak" yang tergencet | "Kalau tidak disiapkan… **anak Anda** berikutnya" | low rumble, tick melambat |
+| 29–33 | **Titik balik** | Rantai patah → sapuan kuas → "PUTUSKAN RANTAINYA" (serif kapital) | "**PUTUSKAN RANTAINYA**" | chain snap, sweep, impact |
+| 33–38,5 | Solusi 1 | Dua kartu polis tanpa nama masuk lalu mengunci | "Cukup **2 polis**. Bayar **5 tahun**." | glass shimmer, click |
+| 38,5–44 | Solusi 2 | Garis waktu usia, nominal cair di-blur "Rp•••" | "Dana hari tua **cair 2 kali**. Modal *balik*." | tick, ding × 2 |
+| 44–49,5 | Solusi 3 | Angka hero Rp2,5 M dengan gradasi emas foil dan label serif | "Rp2,5 M untuk keluarga, ^praktis gratis^" | riser → impact |
+| 49,5–55,5 | Penasaran | Kartu kaca dengan angka-angka buram, ikon gembok | "Hitungannya? **Ada.** Tapi tidak muat di sini." | soft pop |
+| 55,5–62 | **CTA** (ditahan 5 dtk) | "Valid / Scam??" besar, lalu baris kecil di bawahnya | "**Valid / Scam??** Coba komentar / WA saya jawabanmu?" + Raymon · 0812 8909 0202 | impact logo, musik fade |
 
-**Disclaimer** tampil kecil (Poppins 26 px, `gray`) di y ±1540 dari detik 31 sampai akhir:
+**Disclaimer** tampil kecil (Poppins 26 px, `gray`) di y ±1540 dari detik 33 sampai akhir:
 "Ilustrasi usia 40 tahun. Bukan penawaran resmi. Nilai aktual sesuai ketentuan polis."
 
 ### Aturan teaser: yang ditampilkan dan yang disembunyikan
@@ -179,8 +180,8 @@ Teks di layar di bawah ini **masih placeholder**. Naskah VO baru disusun setelah
 ## 9. Audio dan SFX
 
 - **Musik** dibuat lokal (sintesis, bebas royalti) dalam dua suasana:
-  - **0–27 dtk**: pulsa rendah yang tegang, tempo ±100 BPM.
-  - **27 dtk ke atas**: setelah rantai patah, beralih ke pad hangat dan piano sederhana.
+  - **0–29 dtk**: pulsa rendah yang tegang, tempo ±100 BPM.
+  - **29 dtk ke atas**: setelah rantai patah, beralih ke pad hangat dan piano sederhana.
   - Fade-out 1,5 dtk di akhir.
 - **SFX yang sudah ada**: `sfx/whoosh`, `tick`, `pop`, `ding`, `impact`, `riser`, `shimmer`, `sfx2/rustle`, `sfx2/stamp`, `sfx2/click`.
 - **SFX baru**: `paper_slide` (kartu berita masuk), `marker` (stabilo), `chain_snap` (rantai patah), `brush` (sapuan kuas).
@@ -210,7 +211,7 @@ Komposisi baru didaftarkan di `src/Root.tsx` sebagai `AfpSandwich`.
 - [ ] Semua teks penting di area aman (y 230–1500, x < 960)
 - [ ] Setiap angka statistik punya label sumber
 - [ ] Nominal cair tampil buram (Rp•••)
-- [ ] Disclaimer tampil dari detik 31 sampai akhir
+- [ ] Disclaimer tampil dari detik 33 sampai akhir
 - [ ] CTA ditahan 5 dtk: "Valid / Scam?? Coba komentar / WA saya jawabanmu?"
 - [ ] Tidak ada hard cut; titik balik memakai `brushWipe`
 - [ ] Ukuran file ≤15 MB
