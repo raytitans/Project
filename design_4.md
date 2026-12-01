@@ -150,7 +150,7 @@ Teks di layar di bawah ini **masih placeholder**. Naskah VO baru disusun setelah
 
 | Waktu | Bagian | Visual utama | Teks di layar (draft) | SFX |
 |---|---|---|---|---|
-| 0–5 | **Hook** | Counter Rp2,5 M naik, lalu cap "SCAM?" bergetar | "Aset **Rp2,5 M** _"tanpa biaya"?_" → "Kedengarannya **scam**, kan?" | whoosh, tick, impact |
+| 0–5 | **Hook** | 0–1,5: "Generasi sandwich bisa wariskan" kata per kata. 1,5–3: counter emas naik ke **Aset Rp2,5 M**, lalu _"tanpa biaya?"_ kecil miring. 3–5: cap "SCAM?" menghantam dan bergetar, push-in ke kartu berita | "Generasi sandwich bisa wariskan **Aset Rp2,5 M**… _tanpa biaya?_" → "Kedengarannya **scam**, kan?" | whoosh, tick, impact |
 | 5–10 | Masalah 1 | Kartu berita masuk miring, stabilo emas di angka | "**9 dari 10** pekerja menanggung 2 generasi" · *Sumber: Survei Sun Life 2026* | paper slide, marker |
 | 10–15 | Masalah 2 | Kartu berita kedua menumpuk di atas yang pertama | "**62%** generasi sandwich berutang dalam setahun" · *Sumber: YouGov 2025* | paper slide, marker |
 | 15–20 | Masalah 3 | Kartu ketiga menumpuk | "Hanya **5%** lansia hidup dari dana pensiun" · *Sumber: BPS 2025* | paper slide, marker |
