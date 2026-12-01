@@ -1,7 +1,7 @@
 """Audio untuk gaya "Midnight Gold" (design_4.md), sintesis lokal tanpa aset eksternal.
 
 Output:
-  public/music4.wav        62 dtk, dua suasana: tegang (0-29 dtk) -> hangat (29 dtk ke atas)
+  public/music4.wav        60,5 dtk, dua suasana: tegang (0-31,7 dtk) -> hangat setelah rantai patah
   public/sfx4/paper.wav    kartu berita meluncur masuk
   public/sfx4/marker.wav   stabilo menyapu angka
   public/sfx4/chain.wav    rantai patah
@@ -116,12 +116,12 @@ for s0, f in [(0.0, 2600), (0.12, 1800)]:
 save("sfx4/lock.wav", x, 0.8)
 
 # ---------------------------------------------------------------- MUSIK
-D = 62.0
+D = 60.5
 N = int(SR * D)
 T = np.arange(N) / SR
 L = np.zeros(N)
 R = np.zeros(N)
-TURN = 29.0  # detik titik balik (rantai patah)
+TURN = 31.7  # detik titik balik (rantai patah), sinkron dengan VO "putuskan"
 BPM = 100
 beat = 60 / BPM
 

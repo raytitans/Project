@@ -1,4 +1,4 @@
-# Naskah VO: "Putuskan Rantai Sandwich" (±62 detik, draft 1)
+# Naskah VO: "Putuskan Rantai Sandwich" (disetujui)
 
 Gaya visual: design_4.md ("Midnight Gold"). Suara: ElevenLabs "Janu – Calm Narrator".
 Angka ditulis sebagai kata supaya dibaca dengan benar. Kata **tebal** = penekanan.
@@ -21,4 +21,10 @@ Tidak menyebut nama produk maupun nama perusahaan.
 
 **Jumlah kata:** ±125 kata, sekitar 52–55 detik dengan tempo tenang. Sisa waktu untuk jeda dan CTA yang ditahan.
 
-**Catatan sinkronisasi:** setelah VO dibuat, batas scene di `src/afp4/AfpSandwich.tsx` (array `B`) disesuaikan dengan jeda VO, lalu volume musik diturunkan ke ±0,16.
+**Status:** VO sudah dibuat di ElevenLabs (Janu – Calm Narrator, model eleven_v4, 1 take, durasi asli 61,9 dtk).
+- `public/vo4_raw.mp3` = file asli dari ElevenLabs.
+- `public/vo4.wav` = dipercepat 1,08× (nada tidak berubah) + jeda 0,3 dtk di awal → 57,6 dtk.
+- Timestamp per kata (Scribe, sudah dikonversi ke waktu video) ada di `src/afp4/vo-words.json`.
+- Batas scene di `src/afp4/AfpSandwich.tsx` (array `B`) mengikuti awal tiap paragraf VO. Total video 60,5 dtk; CTA tampil penuh ±5 dtk setelah VO selesai.
+
+Waktu di tabel atas adalah draft awal; waktu final mengikuti `vo-words.json`.

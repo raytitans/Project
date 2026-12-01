@@ -1,0 +1,652 @@
+[
+{
+"text": "Generasi",
+"start": 0.3,
+"end": 0.744
+},
+{
+"text": "sandwich",
+"start": 0.819,
+"end": 1.337
+},
+{
+"text": "bisa",
+"start": 1.411,
+"end": 1.633
+},
+{
+"text": "wariskan",
+"start": 1.707,
+"end": 2.078
+},
+{
+"text": "aset",
+"start": 2.263,
+"end": 2.448
+},
+{
+"text": "dua",
+"start": 2.522,
+"end": 2.744
+},
+{
+"text": "koma",
+"start": 2.893,
+"end": 3.041
+},
+{
+"text": "lima",
+"start": 3.115,
+"end": 3.263
+},
+{
+"text": "miliar…",
+"start": 3.337,
+"end": 4.226
+},
+{
+"text": "tanpa",
+"start": 4.337,
+"end": 4.522
+},
+{
+"text": "biaya?",
+"start": 4.596,
+"end": 5.189
+},
+{
+"text": "Kedengarannya",
+"start": 5.633,
+"end": 6.226
+},
+{
+"text": "scam,",
+"start": 6.3,
+"end": 6.633
+},
+{
+"text": "kan?",
+"start": 6.67,
+"end": 6.893
+},
+{
+"text": "Faktanya,",
+"start": 7.411,
+"end": 8.152
+},
+{
+"text": "hampir",
+"start": 8.3,
+"end": 8.596
+},
+{
+"text": "separuh",
+"start": 8.67,
+"end": 9.041
+},
+{
+"text": "orang",
+"start": 9.189,
+"end": 9.337
+},
+{
+"text": "usia",
+"start": 9.411,
+"end": 9.633
+},
+{
+"text": "dua",
+"start": 9.707,
+"end": 9.819
+},
+{
+"text": "puluh",
+"start": 9.856,
+"end": 10.004
+},
+{
+"text": "lima",
+"start": 10.078,
+"end": 10.374
+},
+{
+"text": "sampai",
+"start": 10.448,
+"end": 10.744
+},
+{
+"text": "empat",
+"start": 10.819,
+"end": 11.041
+},
+{
+"text": "puluh",
+"start": 11.115,
+"end": 11.226
+},
+{
+"text": "lima",
+"start": 11.263,
+"end": 11.485
+},
+{
+"text": "tahun",
+"start": 11.559,
+"end": 11.856
+},
+{
+"text": "adalah",
+"start": 12.078,
+"end": 12.374
+},
+{
+"text": "generasi",
+"start": 12.448,
+"end": 12.893
+},
+{
+"text": "sandwich.",
+"start": 12.967,
+"end": 13.744
+},
+{
+"text": "Sembilan",
+"start": 14.004,
+"end": 14.448
+},
+{
+"text": "dari",
+"start": 14.522,
+"end": 14.67
+},
+{
+"text": "sepuluh",
+"start": 14.744,
+"end": 14.967
+},
+{
+"text": "pekerja",
+"start": 15.041,
+"end": 15.485
+},
+{
+"text": "menanggung",
+"start": 15.559,
+"end": 16.004
+},
+{
+"text": "dua",
+"start": 16.152,
+"end": 16.3
+},
+{
+"text": "generasi",
+"start": 16.374,
+"end": 16.819
+},
+{
+"text": "sekaligus.",
+"start": 16.893,
+"end": 17.67
+},
+{
+"text": "Enam",
+"start": 17.856,
+"end": 18.004
+},
+{
+"text": "puluh",
+"start": 18.078,
+"end": 18.226
+},
+{
+"text": "dua",
+"start": 18.3,
+"end": 18.374
+},
+{
+"text": "persen",
+"start": 18.448,
+"end": 18.744
+},
+{
+"text": "sampai",
+"start": 18.967,
+"end": 19.337
+},
+{
+"text": "berutang.",
+"start": 19.411,
+"end": 20.041
+},
+{
+"text": "Dan",
+"start": 20.226,
+"end": 20.374
+},
+{
+"text": "hanya",
+"start": 20.448,
+"end": 20.67
+},
+{
+"text": "sekitar",
+"start": 20.744,
+"end": 21.041
+},
+{
+"text": "lima",
+"start": 21.115,
+"end": 21.337
+},
+{
+"text": "persen",
+"start": 21.411,
+"end": 21.633
+},
+{
+"text": "rumah",
+"start": 21.707,
+"end": 21.93
+},
+{
+"text": "tangga",
+"start": 21.967,
+"end": 22.152
+},
+{
+"text": "lansia",
+"start": 22.226,
+"end": 22.67
+},
+{
+"text": "yang",
+"start": 22.819,
+"end": 22.967
+},
+{
+"text": "hidup",
+"start": 23.041,
+"end": 23.337
+},
+{
+"text": "dari",
+"start": 23.411,
+"end": 23.559
+},
+{
+"text": "dana",
+"start": 23.633,
+"end": 23.781
+},
+{
+"text": "pensiun.",
+"start": 23.856,
+"end": 24.633
+},
+{
+"text": "Anda",
+"start": 24.893,
+"end": 25.189
+},
+{
+"text": "terjepit",
+"start": 25.263,
+"end": 25.856
+},
+{
+"text": "di",
+"start": 25.893,
+"end": 25.93
+},
+{
+"text": "tengah.",
+"start": 26.004,
+"end": 26.522
+},
+{
+"text": "Kalau",
+"start": 26.744,
+"end": 26.967
+},
+{
+"text": "tidak",
+"start": 27.041,
+"end": 27.189
+},
+{
+"text": "disiapkan",
+"start": 27.263,
+"end": 27.633
+},
+{
+"text": "dari",
+"start": 27.67,
+"end": 27.781
+},
+{
+"text": "sekarang…",
+"start": 27.856,
+"end": 28.819
+},
+{
+"text": "anak",
+"start": 28.967,
+"end": 29.189
+},
+{
+"text": "Anda",
+"start": 29.263,
+"end": 29.522
+},
+{
+"text": "yang",
+"start": 29.559,
+"end": 29.633
+},
+{
+"text": "berikutnya.",
+"start": 29.707,
+"end": 30.448
+},
+{
+"text": "Saatnya…",
+"start": 30.744,
+"end": 31.522
+},
+{
+"text": "putuskan",
+"start": 31.707,
+"end": 32.226
+},
+{
+"text": "rantainya.",
+"start": 32.337,
+"end": 33.041
+},
+{
+"text": "Caranya?",
+"start": 33.263,
+"end": 33.893
+},
+{
+"text": "Cukup",
+"start": 34.078,
+"end": 34.3
+},
+{
+"text": "dua",
+"start": 34.374,
+"end": 34.485
+},
+{
+"text": "polis.",
+"start": 34.522,
+"end": 35.115
+},
+{
+"text": "Bayarnya",
+"start": 35.263,
+"end": 35.781
+},
+{
+"text": "cukup",
+"start": 35.93,
+"end": 36.152
+},
+{
+"text": "lima",
+"start": 36.226,
+"end": 36.374
+},
+{
+"text": "tahun.",
+"start": 36.448,
+"end": 36.893
+},
+{
+"text": "Dana",
+"start": 37.041,
+"end": 37.263
+},
+{
+"text": "hari",
+"start": 37.374,
+"end": 37.485
+},
+{
+"text": "tua",
+"start": 37.559,
+"end": 37.781
+},
+{
+"text": "cair",
+"start": 37.856,
+"end": 38.152
+},
+{
+"text": "dua",
+"start": 38.226,
+"end": 38.337
+},
+{
+"text": "kali,",
+"start": 38.374,
+"end": 38.781
+},
+{
+"text": "saat",
+"start": 38.893,
+"end": 39.115
+},
+{
+"text": "Anda",
+"start": 39.189,
+"end": 39.411
+},
+{
+"text": "masih",
+"start": 39.485,
+"end": 39.707
+},
+{
+"text": "hidup.",
+"start": 39.781,
+"end": 40.078
+},
+{
+"text": "Modalnya",
+"start": 40.3,
+"end": 40.67
+},
+{
+"text": "balik.",
+"start": 40.744,
+"end": 41.189
+},
+{
+"text": "Dan",
+"start": 41.337,
+"end": 41.485
+},
+{
+"text": "keluarga",
+"start": 41.559,
+"end": 42.078
+},
+{
+"text": "tetap",
+"start": 42.226,
+"end": 42.522
+},
+{
+"text": "menerima",
+"start": 42.559,
+"end": 42.967
+},
+{
+"text": "aset",
+"start": 43.152,
+"end": 43.337
+},
+{
+"text": "dua",
+"start": 43.411,
+"end": 43.633
+},
+{
+"text": "koma",
+"start": 43.707,
+"end": 43.856
+},
+{
+"text": "lima",
+"start": 43.93,
+"end": 44.078
+},
+{
+"text": "miliar.",
+"start": 44.152,
+"end": 44.744
+},
+{
+"text": "Praktis",
+"start": 44.893,
+"end": 45.337
+},
+{
+"text": "gratis.",
+"start": 45.411,
+"end": 46.189
+},
+{
+"text": "Bukan",
+"start": 46.374,
+"end": 46.596
+},
+{
+"text": "sulap,",
+"start": 46.67,
+"end": 47.263
+},
+{
+"text": "cuma",
+"start": 47.3,
+"end": 47.485
+},
+{
+"text": "hitungan.",
+"start": 47.559,
+"end": 48.152
+},
+{
+"text": "Hitungan",
+"start": 48.3,
+"end": 48.596
+},
+{
+"text": "lengkapnya",
+"start": 48.67,
+"end": 49.115
+},
+{
+"text": "ada.",
+"start": 49.263,
+"end": 49.707
+},
+{
+"text": "Tapi",
+"start": 49.856,
+"end": 50.226
+},
+{
+"text": "tidak",
+"start": 50.3,
+"end": 50.522
+},
+{
+"text": "muat",
+"start": 50.596,
+"end": 50.819
+},
+{
+"text": "di",
+"start": 50.893,
+"end": 50.967
+},
+{
+"text": "video",
+"start": 51.115,
+"end": 51.263
+},
+{
+"text": "ini.",
+"start": 51.411,
+"end": 51.781
+},
+{
+"text": "Menurut",
+"start": 52.004,
+"end": 52.3
+},
+{
+"text": "Anda,",
+"start": 52.374,
+"end": 52.67
+},
+{
+"text": "valid",
+"start": 52.967,
+"end": 53.337
+},
+{
+"text": "atau",
+"start": 53.411,
+"end": 53.596
+},
+{
+"text": "scam?",
+"start": 53.633,
+"end": 54.115
+},
+{
+"text": "Coba",
+"start": 54.3,
+"end": 54.448
+},
+{
+"text": "tulis",
+"start": 54.522,
+"end": 54.744
+},
+{
+"text": "di",
+"start": 54.781,
+"end": 54.819
+},
+{
+"text": "komentar…",
+"start": 54.856,
+"end": 55.485
+},
+{
+"text": "atau",
+"start": 55.633,
+"end": 56.004
+},
+{
+"text": "WA",
+"start": 56.226,
+"end": 56.596
+},
+{
+"text": "saya",
+"start": 56.67,
+"end": 56.819
+},
+{
+"text": "jawabanmu.",
+"start": 56.893,
+"end": 57.707
+}
+]
