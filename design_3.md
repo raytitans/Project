@@ -436,7 +436,9 @@ export const Word: React.FC<{ w: W; exitAt?: number }> = ({ w, exitAt }) => {
   return (
     <span style={{
       display: "inline-block", opacity: a.opacity, filter: `blur(${a.blur}px)`,
-      transform: `scale(${a.scale})`, lineHeight: 0.95, whiteSpace: "pre", ...VARIANT[w.v],
+      transform: `scale(${a.scale})`, lineHeight: 0.95, whiteSpace: "pre",
+      marginInline: "0.12em", // spasi antar-kata, ikut ukuran font kata itu sendiri
+      ...VARIANT[w.v],
     }}>
       {w.t}
     </span>
@@ -469,7 +471,7 @@ export const Headline: React.FC<{
   }}>
     <div style={{ display: "flex", flexDirection: "column", alignItems: align, gap: 6 }}>
       {lines.map((ws, i) => (
-        <div key={i} style={{ display: "flex", alignItems: "baseline", gap: "0.22em" }}>
+        <div key={i} style={{ display: "flex", alignItems: "baseline" }}>
           {ws.map((w, j) => <Word key={j} w={w} exitAt={exitAt} />)}
         </div>
       ))}
@@ -594,68 +596,38 @@ export const Sfx: React.FC<{ at: number; src: string; volume?: number }> = ({ at
 ```
 
 ### Contoh pemakaian: `src/design3/Demo.tsx`
-```tsx
-import React from "react";
-import { Sequence } from "remotion";
-import { Counter, Headline, MediaIn, Outro, PaperBackground, Sfx, TintFlash, line } from "./components";
-import { T } from "./tokens";
 
-// Durasi scene (frame). Scene berikutnya mulai setelah exit + gap.
-const S1 = 100, S2 = 45, S3 = 75, S4 = 66, OUT = 100;
-const at = (...d: number[]) => d.reduce((a, b) => a + b, 0);
+Kode di atas sudah terpasang di `src/design3/` dan diuji render. Demo 20 detik (`Design3Demo`, sudah terdaftar di `Root.tsx`) berisi 7 pola scene yang bisa langsung ditiru:
 
-export const Design3Demo: React.FC = () => (
-  <>
-    <PaperBackground logo="logo.png">
-      {/* 1. Hook angka */}
-      <Sequence durationInFrames={S1}>
-        <div style={{ position: "absolute", top: 780, width: "100%", textAlign: "center" }}>
-          <Counter from={20} to={10000} suffix="k" exitAt={S1 - T.wordOut} />
-        </div>
-        <Headline top={1030} exitAt={S1 - T.wordOut}
-          lines={[line("Cuma sedikit yang beli", [48, 56, 64, 72], "phrase")]} />
-        <Sfx at={0} src="sfx/tick.wav" volume={0.12} />
-      </Sequence>
+| # | Pola | Komponen |
+|---|---|---|
+| 1 | Hook angka + frasa kecil | `Counter` + `Headline` |
+| 2 | Scene napas | `Headline` (label + key) |
+| 3 | Headline 3 tingkat + objek naik | `Headline` + `MediaIn enter="up"` |
+| 4 | Daftar negatif 3x | `Sequence` bersarang + `phrase/phraseBold` |
+| 5 | Tiga langkah | `MediaIn` dengan `white`, `right`, `up` |
+| 6 | Tagline + tint flash | `TintFlash` (10 frame terakhir scene) |
+| 7 | Outro gelap | `Outro` (langsung setelah flash, tanpa gap) |
 
-      {/* 2. Napas */}
-      <Sequence from={at(S1, T.gap)} durationInFrames={S2}>
-        <Headline exitAt={S2 - T.wordOut}
-          lines={[line("Kedengarannya", 0, "label"), line("Familiar?", 6, "key")]} />
-      </Sequence>
-
-      {/* 3. Headline 3 tingkat + objek naik */}
-      <Sequence from={at(S1, S2, T.gap * 2)} durationInFrames={S3}>
-        <Headline top={330} exitAt={S3 - T.wordOut} lines={[
-          line("Mereka tidak", 0, "label"),
-          [...line("Membangun", 10, "key"), ...line("sebuah", 20, "mid")],
-          line("Jembatan", 30, "heroGhost"),
-        ]} />
-        <MediaIn src="pillar.png" enter="up" at={8} exitAt={S3 - T.objOut} y={1450} width={900} />
-        <Sfx at={6} src="sfx/whoosh.wav" volume={0.25} />
-      </Sequence>
-
-      {/* 4. Tagline + tint flash */}
-      <Sequence from={at(S1, S2, S3, T.gap * 3)} durationInFrames={S4}>
-        <Headline lines={[line("Sistemnya", 0, "label"), line("Menjual", 8, "key")]} />
-        <TintFlash at={S4 - 10} />
-        <Sfx at={S4 - 18} src="sfx/riser.wav" volume={0.35} />
-      </Sequence>
-    </PaperBackground>
-
-    {/* 5. Outro */}
-    <Sequence from={at(S1, S2, S3, S4, T.gap * 3)} durationInFrames={OUT}>
-      <Outro logo={<div style={{ fontSize: 110, fontWeight: 700, color: "#fff" }}>BRAND</div>}
-        tagline="Tagline bisnis Anda" url="www.domain.com" />
-      <Sfx at={0} src="sfx/impact.wav" volume={0.6} />
-    </Sequence>
-  </>
-);
+```bash
+npm run dev                                                      # preview di Remotion Studio
+npx remotion render src/index.ts Design3Demo out/design3-demo.mp4
 ```
 
-Daftarkan di `Root.tsx`:
+Pola dasar satu scene:
 ```tsx
-<Composition id="Design3Demo" component={Design3Demo}
-  durationInFrames={100 + 45 + 75 + 66 + 100 + 6} fps={30} width={1080} height={1920} />
+<PaperBackground logo="logo.png">  {/* atau logo={<LogoJsx />} */}
+  <Sequence from={0} durationInFrames={96}>
+    <Headline top={330} exitAt={96 - T.wordOut} lines={[
+      line("Mereka tidak", 0, "label"),
+      [...line("Membangun", 10, "key"), ...line("sebuah", 20, "mid")],
+      line("Jembatan", 30, "heroGhost"),
+    ]} />
+    <MediaIn src="objek.png" enter="up" at={8} exitAt={96 - T.objOut} y={1450} width={900} />
+    <Sfx at={6} src="sfx/whoosh.wav" volume={0.25} />
+  </Sequence>
+  {/* scene berikutnya: from = 96 + T.gap */}
+</PaperBackground>
 ```
 
 **Sinkron VO** (sama dengan alur di `src/afp/`): ambil timestamp per kata (ElevenLabs Scribe), ubah ke frame, lalu berikan sebagai array: `line("Build the", [wf(42), wf(43)], "key")`, di mana `wf(i)` = frame awal kata ke-i dikurangi frame awal scene.

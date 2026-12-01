@@ -3,6 +3,7 @@ import { Composition } from "remotion";
 import { Main } from "./Main";
 import { StyleDemo } from "./StyleDemo";
 import { AfpVideo, AFP_DURATION } from "./afp/AfpVideo";
+import { Design3Demo, DESIGN3_DURATION } from "./design3/Demo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -27,6 +28,14 @@ export const RemotionRoot: React.FC = () => {
       id="AfpBundling"
       component={AfpVideo}
       durationInFrames={AFP_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Design3Demo"
+      component={Design3Demo}
+      durationInFrames={DESIGN3_DURATION}
       fps={30}
       width={1080}
       height={1920}
