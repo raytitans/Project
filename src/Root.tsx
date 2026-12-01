@@ -4,6 +4,7 @@ import { Main } from "./Main";
 import { StyleDemo } from "./StyleDemo";
 import { AfpVideo, AFP_DURATION } from "./afp/AfpVideo";
 import { AfpLedger, LEDGER_TOTAL } from "./afp2/AfpLedger";
+import { AfpMono, MONO_TOTAL } from "./afp3/AfpMono";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -36,6 +37,14 @@ export const RemotionRoot: React.FC = () => {
       id="AfpLedger"
       component={AfpLedger}
       durationInFrames={LEDGER_TOTAL}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="AfpMono"
+      component={AfpMono}
+      durationInFrames={MONO_TOTAL}
       fps={30}
       width={1080}
       height={1920}
